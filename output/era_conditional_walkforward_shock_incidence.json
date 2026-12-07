@@ -23,15 +23,15 @@
         "end": "2099-12-31"
       }
     ],
-    "generated_at": "2026-12-06T15:32:05.940151Z",
+    "generated_at": "2026-12-07T19:03:09.961798Z",
     "seed": 42
   },
   "shock_incidence": {
     "oil_shock": {
       "raw_col": "wti",
       "measure_kind": "abs_log_diff",
-      "walkforward_overall_incidence": 0.09956167814652474,
-      "n_classified_total": 3194,
+      "walkforward_overall_incidence": 0.09953051643192488,
+      "n_classified_total": 3195,
       "n_warmup_dropped_total": 63,
       "by_era": {
         "pre_covid": {
@@ -49,19 +49,19 @@
           "end_of_era_cutoff": 0.04489349343748502
         },
         "post_etf": {
-          "n_total": 735,
-          "n_classified": 735,
+          "n_total": 736,
+          "n_classified": 736,
           "n_warmup_dropped": 0,
-          "walkforward_incidence": 0.1401360544217687,
-          "end_of_era_cutoff": 0.03458284311939691
+          "walkforward_incidence": 0.13994565217391305,
+          "end_of_era_cutoff": 0.034533217728903255
         }
       }
     },
     "dollar_shock": {
       "raw_col": "usd_broad",
       "measure_kind": "abs_diff",
-      "walkforward_overall_incidence": 0.10262828535669587,
-      "n_classified_total": 3196,
+      "walkforward_overall_incidence": 0.10259618392242728,
+      "n_classified_total": 3197,
       "n_warmup_dropped_total": 61,
       "by_era": {
         "pre_covid": {
@@ -79,19 +79,19 @@
           "end_of_era_cutoff": 0.6873999999999967
         },
         "post_etf": {
-          "n_total": 735,
-          "n_classified": 735,
+          "n_total": 736,
+          "n_classified": 736,
           "n_warmup_dropped": 0,
-          "walkforward_incidence": 0.11156462585034013,
-          "end_of_era_cutoff": 0.5841500000000054
+          "walkforward_incidence": 0.11141304347826086,
+          "end_of_era_cutoff": 0.5839000000000056
         }
       }
     },
     "rate_shock": {
       "raw_col": "y10_fred",
       "measure_kind": "abs_diff",
-      "walkforward_overall_incidence": 0.09480600750938674,
-      "n_classified_total": 3196,
+      "walkforward_overall_incidence": 0.09477635283077886,
+      "n_classified_total": 3197,
       "n_warmup_dropped_total": 61,
       "by_era": {
         "pre_covid": {
@@ -109,10 +109,10 @@
           "end_of_era_cutoff": 0.10000000000000009
         },
         "post_etf": {
-          "n_total": 735,
-          "n_classified": 735,
+          "n_total": 736,
+          "n_classified": 736,
           "n_warmup_dropped": 0,
-          "walkforward_incidence": 0.06394557823129252,
+          "walkforward_incidence": 0.06385869565217392,
           "end_of_era_cutoff": 0.08000000000000007
         }
       }
@@ -120,8 +120,8 @@
     "banking_shock": {
       "raw_col": "stlfsi",
       "measure_kind": "level",
-      "walkforward_overall_incidence": 0.113856740694401,
-      "n_classified_total": 3197,
+      "walkforward_overall_incidence": 0.11382113821138211,
+      "n_classified_total": 3198,
       "n_warmup_dropped_total": 60,
       "by_era": {
         "pre_covid": {
@@ -139,10 +139,10 @@
           "end_of_era_cutoff": 0.4198
         },
         "post_etf": {
-          "n_total": 735,
-          "n_classified": 735,
+          "n_total": 736,
+          "n_classified": 736,
           "n_warmup_dropped": 0,
-          "walkforward_incidence": 0.12380952380952381,
+          "walkforward_incidence": 0.12364130434782608,
           "end_of_era_cutoff": -0.3392
         }
       }
@@ -150,8 +150,8 @@
     "gprd_threat_shock": {
       "raw_col": "gprd_threat",
       "measure_kind": "level",
-      "walkforward_overall_incidence": 0.1504535502033156,
-      "n_classified_total": 3197,
+      "walkforward_overall_incidence": 0.15040650406504066,
+      "n_classified_total": 3198,
       "n_warmup_dropped_total": 60,
       "by_era": {
         "pre_covid": {
@@ -169,11 +169,11 @@
           "end_of_era_cutoff": 247.38201904296875
         },
         "post_etf": {
-          "n_total": 735,
-          "n_classified": 735,
+          "n_total": 736,
+          "n_classified": 736,
           "n_warmup_dropped": 0,
-          "walkforward_incidence": 0.18775510204081633,
-          "end_of_era_cutoff": 287.66181640625007
+          "walkforward_incidence": 0.1875,
+          "end_of_era_cutoff": 287.57333984375003
         }
       }
     }
