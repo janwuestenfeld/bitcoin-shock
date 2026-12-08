@@ -1,9 +1,9 @@
 {
-  "current_date": "2026-12-04",
-  "current_vix": 21.67,
+  "current_date": "2026-12-07",
+  "current_vix": 23.26,
   "vix_bin": "mid_stress",
   "current_era": "post_etf",
-  "btc_prior_60d": -0.47377507758566595,
+  "btc_prior_60d": -0.416603153201893,
   "btc_prior_direction": "down",
   "beta_60": {
     "today": null,
@@ -3016,7 +3016,7 @@
   ],
   "active_shocks": {
     "oil_shock": false,
-    "dollar_shock": false,
+    "dollar_shock": true,
     "rate_shock": false,
     "banking_shock": false,
     "gprd_threat_shock": false
@@ -3030,17 +3030,17 @@
         "kind": "unsigned"
       },
       "raw_current": 0.0,
-      "cutoff_current": 0.034533217728903255,
+      "cutoff_current": 0.03448359233840959,
       "raw_60d_ago": 0.0,
       "raw_change_60d_pct": null,
       "raw_change_60d_abs": 0.0,
-      "cutoff_60d_ago": 0.03395909151661113,
-      "cutoff_change_60d_pct": 1.6906406698520948,
+      "cutoff_60d_ago": 0.03395179216326244,
+      "cutoff_change_60d_pct": 1.5663390391585486,
       "active": false,
       "prior_active": false,
       "proximity": 0.0,
       "proximity_label": "0% of cutoff",
-      "days_since_last_fire": 3,
+      "days_since_last_fire": 6,
       "last_fire_date": "2026-12-01",
       "trend_20d": "rising"
     },
@@ -3051,19 +3051,19 @@
         "source": "FRED DTWEXBGS",
         "kind": "unsigned"
       },
-      "raw_current": 0.0,
-      "cutoff_current": 0.5839000000000056,
-      "raw_60d_ago": 0.13939999999999486,
-      "raw_change_60d_pct": -100.0,
-      "raw_change_60d_abs": -0.13939999999999486,
-      "cutoff_60d_ago": 0.5940800000000028,
-      "cutoff_change_60d_pct": -1.7135739294366292,
-      "active": false,
+      "raw_current": 0.6011000000000024,
+      "cutoff_current": 0.5836500000000058,
+      "raw_60d_ago": 0.0,
+      "raw_change_60d_pct": null,
+      "raw_change_60d_abs": 0.6011000000000024,
+      "cutoff_60d_ago": 0.5925500000000028,
+      "cutoff_change_60d_pct": -1.5019829550243835,
+      "active": true,
       "prior_active": false,
-      "proximity": 0.0,
-      "proximity_label": "0% of cutoff",
-      "days_since_last_fire": 11,
-      "last_fire_date": "2026-11-23",
+      "proximity": 1.0298980553413801,
+      "proximity_label": "103% of cutoff",
+      "days_since_last_fire": 0,
+      "last_fire_date": "2026-12-07",
       "trend_20d": "rising"
     },
     "rate_shock": {
@@ -3073,18 +3073,18 @@
         "source": "FRED DGS10",
         "kind": "unsigned"
       },
-      "raw_current": 0.0,
+      "raw_current": 0.07000000000000028,
       "cutoff_current": 0.08000000000000007,
       "raw_60d_ago": 0.009999999999999787,
-      "raw_change_60d_pct": -100.0,
-      "raw_change_60d_abs": -0.009999999999999787,
+      "raw_change_60d_pct": 600.0000000000177,
+      "raw_change_60d_abs": 0.0600000000000005,
       "cutoff_60d_ago": 0.08000000000000007,
       "cutoff_change_60d_pct": 0.0,
       "active": false,
       "prior_active": false,
-      "proximity": 0.0,
-      "proximity_label": "0% of cutoff",
-      "days_since_last_fire": 3,
+      "proximity": 0.8750000000000028,
+      "proximity_label": "88% of cutoff",
+      "days_since_last_fire": 6,
       "last_fire_date": "2026-12-01",
       "trend_20d": "rising"
     },
@@ -3104,9 +3104,9 @@
       "cutoff_change_60d_pct": -0.0010000000000000009,
       "active": false,
       "prior_active": false,
-      "proximity": -2.487893802872907,
-      "proximity_label": "-2.49\u03c3 vs threshold",
-      "days_since_last_fire": 239,
+      "proximity": -2.505059081422282,
+      "proximity_label": "-2.51\u03c3 vs threshold",
+      "days_since_last_fire": 242,
       "last_fire_date": "2026-04-09",
       "trend_20d": "falling"
     },
@@ -3117,30 +3117,24 @@
         "source": "Caldara-Iacoviello",
         "kind": "unsigned"
       },
-      "raw_current": 127.52332305908203,
-      "cutoff_current": 287.57333984375003,
-      "raw_60d_ago": 184.78851318359375,
-      "raw_change_60d_pct": -30.989583247318397,
-      "raw_change_60d_abs": -57.26519012451172,
-      "cutoff_60d_ago": 285.13008422851567,
-      "cutoff_change_60d_pct": 0.856891555952477,
+      "raw_current": 114.430419921875,
+      "cutoff_current": 287.48486328125,
+      "raw_60d_ago": 219.26397705078125,
+      "raw_change_60d_pct": -47.8115733094757,
+      "raw_change_60d_abs": -104.83355712890625,
+      "cutoff_60d_ago": 284.86705017089844,
+      "cutoff_change_60d_pct": 0.9189596019550494,
       "active": false,
       "prior_active": false,
-      "proximity": 0.44344626358052,
-      "proximity_label": "44% of cutoff",
-      "days_since_last_fire": 43,
+      "proximity": 0.3980398084817645,
+      "proximity_label": "40% of cutoff",
+      "days_since_last_fire": 46,
       "last_fire_date": "2026-10-22",
       "trend_20d": "falling"
     }
   },
   "shock_history": {
     "oil_shock": [
-      {
-        "date": "2023-12-19",
-        "raw": 0.014719,
-        "cutoff": 0.045228,
-        "active": 0
-      },
       {
         "date": "2023-12-20",
         "raw": 0.008702,
@@ -7634,15 +7628,15 @@
         "raw": 0.0,
         "cutoff": 0.034533,
         "active": 0
+      },
+      {
+        "date": "2026-12-07",
+        "raw": 0.0,
+        "cutoff": 0.034484,
+        "active": 0
       }
     ],
     "dollar_shock": [
-      {
-        "date": "2023-12-19",
-        "raw": 0.447,
-        "cutoff": 0.68749,
-        "active": 0
-      },
       {
         "date": "2023-12-20",
         "raw": 0.0803,
@@ -12136,15 +12130,15 @@
         "raw": 0.0,
         "cutoff": 0.5839,
         "active": 0
+      },
+      {
+        "date": "2026-12-07",
+        "raw": 0.6011,
+        "cutoff": 0.58365,
+        "active": 1
       }
     ],
     "rate_shock": [
-      {
-        "date": "2023-12-19",
-        "raw": 0.02,
-        "cutoff": 0.1,
-        "active": 0
-      },
       {
         "date": "2023-12-20",
         "raw": 0.07,
@@ -16638,15 +16632,15 @@
         "raw": 0.0,
         "cutoff": 0.08,
         "active": 0
+      },
+      {
+        "date": "2026-12-07",
+        "raw": 0.07,
+        "cutoff": 0.08,
+        "active": 0
       }
     ],
     "banking_shock": [
-      {
-        "date": "2023-12-19",
-        "raw": -0.6091,
-        "cutoff": 0.42184,
-        "active": 0
-      },
       {
         "date": "2023-12-20",
         "raw": -0.6091,
@@ -21140,15 +21134,15 @@
         "raw": -0.7884,
         "cutoff": -0.3392,
         "active": 0
+      },
+      {
+        "date": "2026-12-07",
+        "raw": -0.7884,
+        "cutoff": -0.3392,
+        "active": 0
       }
     ],
     "gprd_threat_shock": [
-      {
-        "date": "2023-12-19",
-        "raw": 156.125717,
-        "cutoff": 247.565587,
-        "active": 0
-      },
       {
         "date": "2023-12-20",
         "raw": 95.642494,
@@ -25642,18 +25636,16 @@
         "raw": 127.523323,
         "cutoff": 287.57334,
         "active": 0
+      },
+      {
+        "date": "2026-12-07",
+        "raw": 114.43042,
+        "cutoff": 287.484863,
+        "active": 0
       }
     ]
   },
   "vix_history_90d": [
-    {
-      "date": "2026-08-17",
-      "vix": 15.19
-    },
-    {
-      "date": "2026-08-18",
-      "vix": 15.84
-    },
     {
       "date": "2026-08-19",
       "vix": 14.89
@@ -25965,21 +25957,13 @@
     {
       "date": "2026-12-04",
       "vix": 21.67
+    },
+    {
+      "date": "2026-12-07",
+      "vix": 23.26
     }
   ],
   "vix_history_long": [
-    {
-      "date": "2024-12-04",
-      "vix": 13.45
-    },
-    {
-      "date": "2024-12-05",
-      "vix": 13.54
-    },
-    {
-      "date": "2024-12-06",
-      "vix": 12.77
-    },
     {
       "date": "2024-12-09",
       "vix": 14.19
@@ -28003,43 +27987,52 @@
     {
       "date": "2026-12-04",
       "vix": 21.67
+    },
+    {
+      "date": "2026-12-07",
+      "vix": 23.26
     }
   ],
   "what_changed": [
     {
       "kind": "vix",
-      "text": "VIX 21.67 (+3.21 d/d), regime shifted from low_stress to mid_stress"
+      "text": "VIX 23.26 (+1.59 d/d), mid_stress regime unchanged"
+    },
+    {
+      "kind": "shock",
+      "shock": "dollar_shock",
+      "text": "Dollar fired today (was inactive yesterday)"
     }
   ],
-  "primary_shock": "none",
-  "cell_key": "none__mid_stress__post_etf",
-  "cell_human_label": "No shocks \u00d7 Mid-stress VIX \u00d7 Post-ETF",
-  "cell_n": 32,
+  "primary_shock": "dollar_shock",
+  "cell_key": "dollar_shock__mid_stress__post_etf",
+  "cell_human_label": "Dollar shock \u00d7 Mid-stress VIX \u00d7 Post-ETF",
+  "cell_n": 7,
   "cell_tier_used": "primary",
   "cell_regime_warning": null,
   "horizons": {
     "5": {
-      "share_positive": 0.4375,
-      "mean_outperf": 0.003508920182118739,
-      "n": 32
+      "share_positive": 0.2857142857142857,
+      "mean_outperf": -0.014583688259738912,
+      "n": 7
     },
     "20": {
-      "share_positive": 0.625,
-      "mean_outperf": 0.06953840159683959,
-      "n": 32
+      "share_positive": 0.5714285714285714,
+      "mean_outperf": 0.012049318403823108,
+      "n": 7
     },
     "60": {
-      "share_positive": 0.7241379310344828,
-      "mean_outperf": 0.1473020495465888,
-      "n": 32
+      "share_positive": 0.42857142857142855,
+      "mean_outperf": 0.016147506276813495,
+      "n": 7
     },
     "90": {
-      "share_positive": 0.8,
-      "mean_outperf": 0.1743524193049962,
-      "n": 32
+      "share_positive": 0.5714285714285714,
+      "mean_outperf": 0.06340330103442204,
+      "n": 7
     }
   },
-  "confidence": "medium",
+  "confidence": "low",
   "regime": {
     "label": "BASELINE",
     "display": "Baseline",
@@ -28072,24 +28065,24 @@
   },
   "momentum_conditioned": {
     "prior_up": {
-      "n": 4,
-      "share_positive": 0.75,
-      "mean_outperf": 0.2538822813935315
+      "n": 8,
+      "share_positive": 0.375,
+      "mean_outperf": 0.06339301880486152
     },
     "prior_down": {
-      "n": 16,
-      "share_positive": 0.6875,
-      "mean_outperf": 0.07437167540756517
+      "n": 9,
+      "share_positive": 0.7777777777777778,
+      "mean_outperf": 0.043073103658347676
     },
     "aggregate": {
-      "n": 20,
-      "share_positive": 0.7,
-      "mean_outperf": 0.11027379660475845
+      "n": 17,
+      "share_positive": 0.5882352941176471,
+      "mean_outperf": 0.05263541666847184
     },
     "matched": {
-      "n": 16,
-      "share_positive": 0.6875,
-      "mean_outperf": 0.07437167540756517
+      "n": 9,
+      "share_positive": 0.7777777777777778,
+      "mean_outperf": 0.043073103658347676
     },
     "matched_direction": "down"
   },
@@ -28098,9 +28091,9 @@
     {
       "shock": "oil_shock",
       "label": "Oil",
-      "prior_up_delta_pp": -18.184092131823387,
+      "prior_up_delta_pp": -18.084856232111555,
       "prior_down_delta_pp": 0.1282262791340697,
-      "asymmetry_pp": 18.312318410957456,
+      "asymmetry_pp": 18.213082511245624,
       "kind": "trend_killer",
       "n_fire_up": 122,
       "n_fire_dn": 185
@@ -28108,9 +28101,9 @@
     {
       "shock": "dollar_shock",
       "label": "Dollar",
-      "prior_up_delta_pp": -11.145322516516002,
+      "prior_up_delta_pp": -11.044796873309057,
       "prior_down_delta_pp": -0.6396520198107984,
-      "asymmetry_pp": 10.505670496705203,
+      "asymmetry_pp": 10.405144853498259,
       "kind": "trend_killer",
       "n_fire_up": 152,
       "n_fire_dn": 174
@@ -28118,9 +28111,9 @@
     {
       "shock": "rate_shock",
       "label": "Rates",
-      "prior_up_delta_pp": -9.408994292148737,
+      "prior_up_delta_pp": -9.309954023581332,
       "prior_down_delta_pp": -1.7264025206362845,
-      "asymmetry_pp": 7.6825917715124525,
+      "asymmetry_pp": 7.583551502945047,
       "kind": "trend_killer",
       "n_fire_up": 135,
       "n_fire_dn": 162
@@ -28128,9 +28121,9 @@
     {
       "shock": "banking_shock",
       "label": "Banking",
-      "prior_up_delta_pp": -16.051600517103083,
+      "prior_up_delta_pp": -15.953393921656081,
       "prior_down_delta_pp": 6.527633453061766,
-      "asymmetry_pp": 22.57923397016485,
+      "asymmetry_pp": 22.481027374717847,
       "kind": "reversal",
       "n_fire_up": 112,
       "n_fire_dn": 252
@@ -28138,9 +28131,9 @@
     {
       "shock": "gprd_threat_shock",
       "label": "GPR-Threat",
-      "prior_up_delta_pp": -7.033397837800916,
+      "prior_up_delta_pp": -6.9272514301063275,
       "prior_down_delta_pp": -6.222144172400357,
-      "asymmetry_pp": 0.8112536654005584,
+      "asymmetry_pp": 0.7051072577059703,
       "kind": "drag",
       "n_fire_up": 238,
       "n_fire_dn": 232
@@ -28148,18 +28141,32 @@
   ],
   "what_would_flip": [
     {
-      "trigger": "VIX falls by 7.2 to 14.5",
+      "trigger": "VIX falls by 8.8 to 14.5",
       "effect": "regime shifts to low_stress",
-      "new_share_positive": 0.44329896907216493,
-      "new_n": 97,
+      "new_share_positive": 0.35294117647058826,
+      "new_n": 17,
       "tier": "primary_momentum_conditioned"
     },
     {
-      "trigger": "VIX rises by 8.3 to 30.0",
+      "trigger": "VIX rises by 6.7 to 30.0",
       "effect": "regime shifts to extreme_stress",
-      "new_share_positive": 0.3521594684385382,
-      "new_n": 307,
-      "tier": "fallback_shock_era"
+      "new_share_positive": 1.0,
+      "new_n": 6,
+      "tier": "primary_momentum_conditioned"
+    },
+    {
+      "trigger": "Dollar turns off",
+      "effect": "cell shifts to none__mid_stress__post_etf",
+      "new_share_positive": 0.6875,
+      "new_n": 16,
+      "tier": "primary_momentum_conditioned"
+    },
+    {
+      "trigger": "Rates fires (raw needs +12% to reach cutoff)",
+      "effect": "cell shifts to dollar_shock__mid_stress__post_etf",
+      "new_share_positive": 0.7777777777777778,
+      "new_n": 9,
+      "tier": "primary_momentum_conditioned"
     },
     {
       "trigger": "Banking shock fires (STLFSI4 needs +2.5\u03c3 to reach threshold)",
@@ -28332,8 +28339,8 @@
     {
       "era": "post_etf",
       "vix_bin": "low_stress",
-      "weighted_share": 0.3735224586288413,
-      "total_n": 423,
+      "weighted_share": 0.37089201877934247,
+      "total_n": 426,
       "is_current": false
     },
     {
@@ -28418,8 +28425,8 @@
     {
       "era": "post_etf",
       "vix_bin": "low_stress",
-      "weighted_share": 0.3117408906882591,
-      "total_n": 247,
+      "weighted_share": 0.308,
+      "total_n": 250,
       "is_current": false
     },
     {
@@ -29676,8 +29683,8 @@
       "vix_bin": "low_stress",
       "era": "post_etf",
       "n": 228,
-      "share_positive_60d": 0.4368421052631579,
-      "mean_outperf_60d": -0.015654396048360754,
+      "share_positive_60d": 0.43005181347150256,
+      "mean_outperf_60d": -0.02134153218427023,
       "regime_warning": null,
       "prior_up": {
         "n": 51,
@@ -29735,7 +29742,7 @@
       "shock": "gprd_threat_shock",
       "vix_bin": "mid_stress",
       "era": "post_etf",
-      "n": 76,
+      "n": 77,
       "share_positive_60d": 0.6140350877192983,
       "mean_outperf_60d": 0.02628865035585272,
       "regime_warning": null,
@@ -29920,9 +29927,9 @@
       "mean_outperf_60d": -0.013589381575635044,
       "regime_warning": null,
       "prior_up": {
-        "n": 149,
-        "share_positive": 0.26174496644295303,
-        "mean_outperf": -0.041550808128347334
+        "n": 152,
+        "share_positive": 0.2565789473684211,
+        "mean_outperf": -0.04826086100986422
       },
       "prior_down": {
         "n": 97,
@@ -30156,8 +30163,8 @@
       "vix_bin": "low_stress",
       "era": "post_etf",
       "n": 281,
-      "share_positive_60d": 0.4403292181069959,
-      "mean_outperf_60d": -0.0055247276689524205,
+      "share_positive_60d": 0.4349593495934959,
+      "mean_outperf_60d": -0.010110119048500198,
       "regime_warning": null,
       "prior_up": {
         "n": 98,
@@ -30215,7 +30222,7 @@
       "shock": "any",
       "vix_bin": "mid_stress",
       "era": "post_etf",
-      "n": 94,
+      "n": 95,
       "share_positive_60d": 0.64,
       "mean_outperf_60d": 0.052186052195081864,
       "regime_warning": null,
@@ -30327,6 +30334,6 @@
       "m3_r2_pp": 6.544386044701933
     }
   },
-  "updated": "2026-12-07T19:03:11Z",
-  "panel_n_rows": 3258
+  "updated": "2026-12-08T18:05:41Z",
+  "panel_n_rows": 3259
 }
